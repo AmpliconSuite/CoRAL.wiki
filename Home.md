@@ -46,3 +46,21 @@ The `*_cycles.txt` file
 
 ### Summary
 `amplicon_summary.txt`
+```
+1/1 amplicons solved.
+------------------------------------------------------------
+AmpliconID = 1
+#Intervals = 2
+AmpliconIntervals:
+        Amplicon-1>chr2:11,450,087-12,860,095
+        Amplicon-1>chr2:14,821,054-16,175,121
+Total Amplicon Size: 2764077
+# Chromosomes: 1
+# Sequence Edges: 23
+# Concordant Edges: 21
+# Discordant Edges: 11
+# Non-Source Edges: 55
+# Source Edges: 0
+Heaviest graph walk solved was a cycle.
+Cycle=1;Copy_count=101.72274978772717;Segments=2+,3+,14+,18-,20+,21+,22+,11+,12+,5+,6+,7+,8+,9+
+```
